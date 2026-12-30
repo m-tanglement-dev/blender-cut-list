@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+id = "cut_list_free"
+version = "1.0.0"
+name = "Cut List Table (free)"
+tagline = "Cut list with sizes and quantities from your model, as CSV"
+maintainer = "Tanglement"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Write the CSV file you ask for"
