@@ -1,5 +1,7 @@
 # How do I make a cut list from a Blender model?
 
+**Pictures, the free download and the workshop PDF edition: [Cut List for Blender](https://tanglement.ai/cut-list-for-blender/?utm_source=github&utm_medium=readme&utm_campaign=places-1231).**
+
 **Cut List Table** is a free add-on for Blender 5.2 and later. It lists every part of your model with quantity, length, width, thickness and material, on screen and as a CSV file.
 
 ![The table the add-on wrote for a seven-part cabinet: parts, quantity, length, width, thickness and material](docs/cut-list-table.png)
