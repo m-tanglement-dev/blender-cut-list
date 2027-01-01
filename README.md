@@ -1,6 +1,6 @@
 # How do I make a cut list from a Blender model?
 
-**New Year's Eve Special: one free copy of each download, the first to claim it gets it: [tanglement.ai/first-one-free](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=readme&utm_campaign=nye)**
+**New Year's Special: the first person to claim [Cabinet Cut List and Nesting](https://tanglement.ai/cabinet-cut-list-and-nesting/?utm_source=github&utm_medium=readme&utm_campaign=nye) gets it free (normal price $89). One free copy of each of our other downloads: [tanglement.ai/first-one-free](https://tanglement.ai/first-one-free/?utm_source=github&utm_medium=readme&utm_campaign=nye)**
 
 **Pictures, the free download and the workshop PDF edition: [Cut List for Blender](https://tanglement.ai/cut-list-for-blender/?utm_source=github&utm_medium=readme&utm_campaign=places-1231).**
 
